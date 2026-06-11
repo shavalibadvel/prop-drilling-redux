@@ -4,7 +4,7 @@ import Dashboard from "./components/Dashboard";
 import WorkoutWrapper from "./components/WorkoutWrapper";
 import Goals from "./components/Goals";
 import Progress from "./components/Progress";
-
+// eujgytfhkjhwgiruwdjlknwgfiy bj
 const App = () => {
   return (
     <div>
